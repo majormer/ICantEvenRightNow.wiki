@@ -1,0 +1,1 @@
+A Finalomega Labs project. [CurseForge](https://www.curseforge.com/wow/addons/icant-even-right-now) · [GitHub](https://github.com/majormer/ICantEvenRightNow) · [Issues](https://github.com/majormer/ICantEvenRightNow/issues) · [Ko-fi](https://ko-fi.com/finalomega)
